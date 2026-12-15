@@ -39,3 +39,7 @@ nav {
   margin: 1 em auto 3em auto;
   width: min(1000px, 100%);
 }
+li {
+  list-style-type:none;
+}
+
