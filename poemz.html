@@ -56,7 +56,6 @@
        <p>bone broth, "original"<p>
        <p>the way people tiptoe into hot tubs</p>
        <p>and tumble the rest down</p>
-       <p>&nbsp;</p>
        <p>So when I hold the softened (hardened) egg</p>
        <p>chopstick / egg \ chopstick</p>
        <p>/egg\ </p>
@@ -122,15 +121,21 @@
 
   <script src="js/script.js"></script>
   <script>
-  const headers = document.querySelectorAll('h3');
-  const list = document.getElementById('list-thing');
+    const headers = document.querySelectorAll('h3');
+    const list = document.getElementById('list-thing');
 
-  headers.forEach(header => {
-    const listItem = document.createElement('li');
-    listItem.textContent = header.textContent;
-    list.appendChild(listItem);
-  });
-</script>
+    headers.forEach((header, index) => {
+      const id = 'poem' + index;
+      header.id = id;
 
+      const listItem = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + id;
+      link.textContent = header.textContent;
+
+      listItem.appendChild(link);
+      list.appendChild(listItem);
+    });
+  </script>
 </body>
 </html>
