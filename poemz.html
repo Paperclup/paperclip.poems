@@ -8,9 +8,20 @@
 
   /* git add . && git commit -m "update" && git push */
 </head>
+<script>
+  const headers = document.querySelectorAll('h3');
+  const list = document.getElementById('list-thing');
+
+  headers.forEach(header => {
+    const listItem = document.createElement('li');
+    listItem.textContent = header.textContent;
+    list.appendChild(listItem);
+  });
+</script>
 <body>
-  
   <main>
+    <ul id="list-thing"></ul>
+
     <section>
       <h3>Poem No 1.</h3>
       <p>thumb in the pie</p>
@@ -110,6 +121,7 @@
     <p>Another figure</p>
     <p>In this shoebox diorama of a room.</p>
     <p>&nbsp;</p>
+
 
   </main>
 
