@@ -8,16 +8,6 @@
 
   /* git add . && git commit -m "update" && git push */
 </head>
-<script>
-  const headers = document.querySelectorAll('h3');
-  const list = document.getElementById('list-thing');
-
-  headers.forEach(header => {
-    const listItem = document.createElement('li');
-    listItem.textContent = header.textContent;
-    list.appendChild(listItem);
-  });
-</script>
 <body>
   <main>
     <ul id="list-thing"></ul>
@@ -131,5 +121,16 @@
   </footer>
 
   <script src="js/script.js"></script>
+  <script>
+  const headers = document.querySelectorAll('h3');
+  const list = document.getElementById('list-thing');
+
+  headers.forEach(header => {
+    const listItem = document.createElement('li');
+    listItem.textContent = header.textContent;
+    list.appendChild(listItem);
+  });
+</script>
+
 </body>
 </html>
