@@ -57,3 +57,21 @@ main {
 .poems section:first-of-type h3 {
   margin-top: 0;
 }
+.word-art p{
+  white-space: pre-wrap;
+  word-spacing: 0.35em;
+}
+
+@media (max-width: 768px) {
+  #list-thing {
+    display: none;
+  }
+  .poems {white-space: nowrap;}
+  .scroll-container {
+    overflow-x: auto; 
+    -webkit-overflow-scrolling: touch; 
+  }
+  .card {
+    flex: 0 0 250px; 
+  }
+}
